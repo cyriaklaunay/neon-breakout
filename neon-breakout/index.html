@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Breakout</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="ui-container">
+        <div id="score">SCORE: <span id="score-value">0000</span></div>
+        <div id="start-screen" class="active">
+            <h1>NEON BREAKOUT</h1>
+            <p>Select Difficulty</p>
+            <div class="difficulty-container">
+                <button class="diff-btn" data-diff="EASY">Easy</button>
+                <button class="diff-btn selected" data-diff="MEDIUM">Medium</button>
+                <button class="diff-btn" data-diff="PRO">Pro</button>
+                <button class="diff-btn" data-diff="EXTREME">Extreme</button>
+                <button class="diff-btn" data-diff="HARDCORE">Hardcore</button>
+            </div>
+            <p style="margin-top: 20px; font-size: 1rem;">Press SPACE to Start</p>
+
+            <div id="leaderboard">
+                <h3>TOP SCORES</h3>
+                <div id="leaderboard-list">
+                    <!-- High scores will be inserted here -->
+                </div>
+            </div>
+        </div>
+        <div id="game-over-screen">
+            <h1>GAME OVER</h1>
+            <div id="name-form">
+                <p>NEW HIGH SCORE!</p>
+                <input type="text" id="player-name" maxlength="3" placeholder="AAA">
+                <button id="save-btn">SAVE</button>
+            </div>
+            <p id="restart-msg">Click to Restart</p>
+        </div>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+    <script src="game.js"></script>
+</body>
+
+</html>
