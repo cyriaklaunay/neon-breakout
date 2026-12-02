@@ -2,22 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using MagicLegends.Core.Data;
 using MagicLegends.Core.Save;
 
 namespace MagicLegends.Progression
 {
-    public enum HeroRarity
-    {
-        N,
-        UC,
-        R,
-        SR,
-        SSR,
-        SSRPlus,
-        UR,
-        LR
-    }
-
     public enum AwakeningUnlock
     {
         Stats = 1,
@@ -33,28 +22,28 @@ namespace MagicLegends.Progression
         private static readonly int[] RedStarLevelCaps = { 0, 125, 150, 175, 200, 250 };
         private static readonly int[] AwakeningLevelReqs = { 0, 50, 100, 150, 200, 250 };
 
-        public static readonly Dictionary<HeroRarity, int> DiscoveryGems = new Dictionary<HeroRarity, int>
+        public static readonly Dictionary<Rarity, int> DiscoveryGems = new Dictionary<Rarity, int>
         {
-            { HeroRarity.N, 10 },
-            { HeroRarity.UC, 20 },
-            { HeroRarity.R, 30 },
-            { HeroRarity.SR, 40 },
-            { HeroRarity.SSR, 50 },
-            { HeroRarity.SSRPlus, 75 },
-            { HeroRarity.UR, 100 },
-            { HeroRarity.LR, 150 }
+            { Rarity.N, 10 },
+            { Rarity.UC, 20 },
+            { Rarity.R, 30 },
+            { Rarity.SR, 40 },
+            { Rarity.SSR, 50 },
+            { Rarity.SSRPlus, 75 },
+            { Rarity.UR, 100 },
+            { Rarity.LR, 150 }
         };
 
-        public static readonly Dictionary<HeroRarity, int> InitialYellowStars = new Dictionary<HeroRarity, int>
+        public static readonly Dictionary<Rarity, int> InitialYellowStars = new Dictionary<Rarity, int>
         {
-            { HeroRarity.N, 1 },
-            { HeroRarity.UC, 2 },
-            { HeroRarity.R, 3 },
-            { HeroRarity.SR, 4 },
-            { HeroRarity.SSR, 5 },
-            { HeroRarity.SSRPlus, 5 },
-            { HeroRarity.UR, 5 },
-            { HeroRarity.LR, 5 }
+            { Rarity.N, 1 },
+            { Rarity.UC, 2 },
+            { Rarity.R, 3 },
+            { Rarity.SR, 4 },
+            { Rarity.SSR, 5 },
+            { Rarity.SSRPlus, 5 },
+            { Rarity.UR, 5 },
+            { Rarity.LR, 5 }
         };
 
         public static int GetLevelCap(int yellowStars, int redStars)

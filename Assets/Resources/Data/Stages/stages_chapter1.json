@@ -1,11 +1,9 @@
 {
-  "stages": [
+  "items": [
     {
-      "id": "stage_001_01",
+      "id": "stage_1_1",
       "chapter": 1,
       "stageNumber": 1,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_goblin_fire"],
       "enemyLevels": [1],
       "recommendedPower": 1000,
@@ -14,11 +12,9 @@
       "repeatRewards": { "gold": 200, "manaStones": 40, "accountExp": 20, "items": [] }
     },
     {
-      "id": "stage_001_02",
+      "id": "stage_1_2",
       "chapter": 1,
       "stageNumber": 2,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_goblin_fire", "enemy_goblin_fire"],
       "enemyLevels": [1, 2],
       "recommendedPower": 1200,
@@ -27,11 +23,9 @@
       "repeatRewards": { "gold": 220, "manaStones": 44, "accountExp": 22, "items": [] }
     },
     {
-      "id": "stage_001_03",
+      "id": "stage_1_3",
       "chapter": 1,
       "stageNumber": 3,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_goblin_fire", "enemy_slime_water"],
       "enemyLevels": [2, 2],
       "recommendedPower": 1400,
@@ -40,11 +34,9 @@
       "repeatRewards": { "gold": 240, "manaStones": 48, "accountExp": 24, "items": [] }
     },
     {
-      "id": "stage_001_04",
+      "id": "stage_1_4",
       "chapter": 1,
       "stageNumber": 4,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_slime_water", "enemy_goblin_fire", "enemy_goblin_fire"],
       "enemyLevels": [3, 2, 3],
       "recommendedPower": 1600,
@@ -53,11 +45,9 @@
       "repeatRewards": { "gold": 260, "manaStones": 52, "accountExp": 26, "items": [] }
     },
     {
-      "id": "stage_001_05",
+      "id": "stage_1_5",
       "chapter": 1,
       "stageNumber": 5,
-      "isBoss": false,
-      "isMiniBoss": true,
       "enemyIds": ["enemy_orc_earth", "enemy_goblin_fire", "enemy_slime_water"],
       "enemyLevels": [5, 3, 3],
       "recommendedPower": 2000,
@@ -66,11 +56,9 @@
       "repeatRewards": { "gold": 320, "manaStones": 80, "accountExp": 40, "items": [] }
     },
     {
-      "id": "stage_001_06",
+      "id": "stage_1_6",
       "chapter": 1,
       "stageNumber": 6,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_bat_dark", "enemy_bat_dark", "enemy_goblin_fire"],
       "enemyLevels": [4, 4, 4],
       "recommendedPower": 2200,
@@ -79,11 +67,9 @@
       "repeatRewards": { "gold": 280, "manaStones": 56, "accountExp": 28, "items": [] }
     },
     {
-      "id": "stage_001_07",
+      "id": "stage_1_7",
       "chapter": 1,
       "stageNumber": 7,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_wolf_wind", "enemy_wolf_wind"],
       "enemyLevels": [5, 5],
       "recommendedPower": 2400,
@@ -92,11 +78,9 @@
       "repeatRewards": { "gold": 300, "manaStones": 60, "accountExp": 30, "items": [] }
     },
     {
-      "id": "stage_001_08",
+      "id": "stage_1_8",
       "chapter": 1,
       "stageNumber": 8,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_goblin_fire", "enemy_slime_water", "enemy_bat_dark"],
       "enemyLevels": [5, 5, 5],
       "recommendedPower": 2600,
@@ -105,11 +89,9 @@
       "repeatRewards": { "gold": 320, "manaStones": 64, "accountExp": 32, "items": [] }
     },
     {
-      "id": "stage_001_09",
+      "id": "stage_1_9",
       "chapter": 1,
       "stageNumber": 9,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_orc_earth", "enemy_wolf_wind", "enemy_goblin_fire"],
       "enemyLevels": [5, 6, 6],
       "recommendedPower": 2800,
@@ -118,11 +100,9 @@
       "repeatRewards": { "gold": 340, "manaStones": 68, "accountExp": 34, "items": [] }
     },
     {
-      "id": "stage_001_10",
+      "id": "stage_1_10",
       "chapter": 1,
       "stageNumber": 10,
-      "isBoss": false,
-      "isMiniBoss": true,
       "enemyIds": ["enemy_golem_earth", "enemy_orc_earth"],
       "enemyLevels": [8, 6],
       "recommendedPower": 3200,
@@ -131,11 +111,9 @@
       "repeatRewards": { "gold": 400, "manaStones": 100, "accountExp": 48, "items": [] }
     },
     {
-      "id": "stage_001_11",
+      "id": "stage_1_11",
       "chapter": 1,
       "stageNumber": 11,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_bat_dark", "enemy_wolf_wind", "enemy_bat_dark"],
       "enemyLevels": [7, 7, 7],
       "recommendedPower": 3400,
@@ -144,11 +122,9 @@
       "repeatRewards": { "gold": 360, "manaStones": 72, "accountExp": 36, "items": [] }
     },
     {
-      "id": "stage_001_12",
+      "id": "stage_1_12",
       "chapter": 1,
       "stageNumber": 12,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_sprite_light", "enemy_slime_water", "enemy_goblin_fire"],
       "enemyLevels": [7, 8, 8],
       "recommendedPower": 3600,
@@ -157,11 +133,9 @@
       "repeatRewards": { "gold": 380, "manaStones": 76, "accountExp": 38, "items": [] }
     },
     {
-      "id": "stage_001_13",
+      "id": "stage_1_13",
       "chapter": 1,
       "stageNumber": 13,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_orc_earth", "enemy_orc_earth", "enemy_wolf_wind"],
       "enemyLevels": [8, 8, 8],
       "recommendedPower": 3800,
@@ -170,11 +144,9 @@
       "repeatRewards": { "gold": 400, "manaStones": 80, "accountExp": 40, "items": [] }
     },
     {
-      "id": "stage_001_14",
+      "id": "stage_1_14",
       "chapter": 1,
       "stageNumber": 14,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_golem_earth", "enemy_bat_dark", "enemy_sprite_light"],
       "enemyLevels": [8, 9, 9],
       "recommendedPower": 4000,
@@ -183,11 +155,9 @@
       "repeatRewards": { "gold": 420, "manaStones": 84, "accountExp": 42, "items": [] }
     },
     {
-      "id": "stage_001_15",
+      "id": "stage_1_15",
       "chapter": 1,
       "stageNumber": 15,
-      "isBoss": false,
-      "isMiniBoss": true,
       "enemyIds": ["enemy_serpent_water", "enemy_golem_earth", "enemy_sprite_light"],
       "enemyLevels": [10, 9, 9],
       "recommendedPower": 4500,
@@ -196,11 +166,9 @@
       "repeatRewards": { "gold": 480, "manaStones": 120, "accountExp": 60, "items": [] }
     },
     {
-      "id": "stage_001_16",
+      "id": "stage_1_16",
       "chapter": 1,
       "stageNumber": 16,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_wolf_wind", "enemy_serpent_water", "enemy_bat_dark"],
       "enemyLevels": [10, 10, 10],
       "recommendedPower": 4800,
@@ -209,11 +177,9 @@
       "repeatRewards": { "gold": 440, "manaStones": 88, "accountExp": 44, "items": [] }
     },
     {
-      "id": "stage_001_17",
+      "id": "stage_1_17",
       "chapter": 1,
       "stageNumber": 17,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_orc_earth", "enemy_serpent_water", "enemy_golem_earth", "enemy_bat_dark"],
       "enemyLevels": [10, 10, 10, 10],
       "recommendedPower": 5000,
@@ -222,11 +188,9 @@
       "repeatRewards": { "gold": 460, "manaStones": 92, "accountExp": 46, "items": [] }
     },
     {
-      "id": "stage_001_18",
+      "id": "stage_1_18",
       "chapter": 1,
       "stageNumber": 18,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_golem_earth", "enemy_serpent_water", "enemy_sprite_light", "enemy_wolf_wind"],
       "enemyLevels": [11, 11, 11, 11],
       "recommendedPower": 5200,
@@ -235,11 +199,9 @@
       "repeatRewards": { "gold": 480, "manaStones": 96, "accountExp": 48, "items": [] }
     },
     {
-      "id": "stage_001_19",
+      "id": "stage_1_19",
       "chapter": 1,
       "stageNumber": 19,
-      "isBoss": false,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_serpent_water", "enemy_golem_earth", "enemy_orc_earth", "enemy_sprite_light", "enemy_wolf_wind"],
       "enemyLevels": [11, 11, 12, 12, 12],
       "recommendedPower": 5500,
@@ -248,11 +210,9 @@
       "repeatRewards": { "gold": 500, "manaStones": 100, "accountExp": 50, "items": [] }
     },
     {
-      "id": "stage_001_20",
+      "id": "stage_1_20",
       "chapter": 1,
       "stageNumber": 20,
-      "isBoss": true,
-      "isMiniBoss": false,
       "enemyIds": ["enemy_boss_treant_earth"],
       "enemyLevels": [15],
       "recommendedPower": 6000,

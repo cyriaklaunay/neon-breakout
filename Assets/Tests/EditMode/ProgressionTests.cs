@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using NUnit.Framework;
+using MagicLegends.Core.Data;
 using MagicLegends.Progression;
 using MagicLegends.Core.Save;
 
@@ -225,27 +226,27 @@ namespace MagicLegends.Tests
         [Test]
         public void DiscoveryGems_MatchRarityTable()
         {
-            Assert.AreEqual(10, HeroProgression.DiscoveryGems[HeroRarity.N]);
-            Assert.AreEqual(20, HeroProgression.DiscoveryGems[HeroRarity.UC]);
-            Assert.AreEqual(30, HeroProgression.DiscoveryGems[HeroRarity.R]);
-            Assert.AreEqual(40, HeroProgression.DiscoveryGems[HeroRarity.SR]);
-            Assert.AreEqual(50, HeroProgression.DiscoveryGems[HeroRarity.SSR]);
-            Assert.AreEqual(75, HeroProgression.DiscoveryGems[HeroRarity.SSRPlus]);
-            Assert.AreEqual(100, HeroProgression.DiscoveryGems[HeroRarity.UR]);
-            Assert.AreEqual(150, HeroProgression.DiscoveryGems[HeroRarity.LR]);
+            Assert.AreEqual(10, HeroProgression.DiscoveryGems[Rarity.N]);
+            Assert.AreEqual(20, HeroProgression.DiscoveryGems[Rarity.UC]);
+            Assert.AreEqual(30, HeroProgression.DiscoveryGems[Rarity.R]);
+            Assert.AreEqual(40, HeroProgression.DiscoveryGems[Rarity.SR]);
+            Assert.AreEqual(50, HeroProgression.DiscoveryGems[Rarity.SSR]);
+            Assert.AreEqual(75, HeroProgression.DiscoveryGems[Rarity.SSRPlus]);
+            Assert.AreEqual(100, HeroProgression.DiscoveryGems[Rarity.UR]);
+            Assert.AreEqual(150, HeroProgression.DiscoveryGems[Rarity.LR]);
         }
 
         [Test]
         public void InitialStars_MatchRarityTable()
         {
-            Assert.AreEqual(1, HeroProgression.InitialYellowStars[HeroRarity.N]);
-            Assert.AreEqual(2, HeroProgression.InitialYellowStars[HeroRarity.UC]);
-            Assert.AreEqual(3, HeroProgression.InitialYellowStars[HeroRarity.R]);
-            Assert.AreEqual(4, HeroProgression.InitialYellowStars[HeroRarity.SR]);
-            Assert.AreEqual(5, HeroProgression.InitialYellowStars[HeroRarity.SSR]);
-            Assert.AreEqual(5, HeroProgression.InitialYellowStars[HeroRarity.SSRPlus]);
-            Assert.AreEqual(5, HeroProgression.InitialYellowStars[HeroRarity.UR]);
-            Assert.AreEqual(5, HeroProgression.InitialYellowStars[HeroRarity.LR]);
+            Assert.AreEqual(1, HeroProgression.InitialYellowStars[Rarity.N]);
+            Assert.AreEqual(2, HeroProgression.InitialYellowStars[Rarity.UC]);
+            Assert.AreEqual(3, HeroProgression.InitialYellowStars[Rarity.R]);
+            Assert.AreEqual(4, HeroProgression.InitialYellowStars[Rarity.SR]);
+            Assert.AreEqual(5, HeroProgression.InitialYellowStars[Rarity.SSR]);
+            Assert.AreEqual(5, HeroProgression.InitialYellowStars[Rarity.SSRPlus]);
+            Assert.AreEqual(5, HeroProgression.InitialYellowStars[Rarity.UR]);
+            Assert.AreEqual(5, HeroProgression.InitialYellowStars[Rarity.LR]);
         }
 
         [Test]

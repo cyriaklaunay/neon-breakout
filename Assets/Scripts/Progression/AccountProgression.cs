@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using MagicLegends.Core.Data;
 using MagicLegends.Core.Save;
 
 namespace MagicLegends.Progression
@@ -80,7 +81,7 @@ namespace MagicLegends.Progression
             return data;
         }
 
-        public bool DiscoverHero(string heroId, HeroRarity rarity)
+        public bool DiscoverHero(string heroId, Rarity rarity)
         {
             if (_heroCache.ContainsKey(heroId)) return false;
 

@@ -82,7 +82,7 @@ namespace MagicLegends
                 if (!save.discoveredHeroIds.Contains(id))
                 {
                     save.discoveredHeroIds.Add(id);
-                    save.gems += hero.discoveryGems;
+                    save.gems += hero.DiscoveryGems;
                 }
             }
         }

@@ -46,11 +46,11 @@ namespace MagicLegends.Core.Data
             _equipment.Clear();
             _stages.Clear();
 
-            IndexArray(_heroes, DataLoader.LoadArray<HeroData>("Data/Heroes/heroes"), d => d.id, "Hero");
-            IndexArray(_supports, DataLoader.LoadArray<SupportData>("Data/Supports/supports"), d => d.id, "Support");
-            IndexArray(_relics, DataLoader.LoadArray<RelicData>("Data/Relics/relics"), d => d.id, "Relic");
-            IndexArray(_equipment, DataLoader.LoadArray<EquipmentData>("Data/Config/equipment"), d => d.id, "Equipment");
-            IndexArray(_stages, DataLoader.LoadArray<StageData>("Data/Stages/stages"), d => d.id, "Stage");
+            IndexArray(_heroes, DataLoader.LoadArray<HeroData>("Data/Heroes/heroes_catalog"), d => d.id, "Hero");
+            IndexArray(_supports, DataLoader.LoadArray<SupportData>("Data/Supports/supports_catalog"), d => d.id, "Support");
+            IndexArray(_relics, DataLoader.LoadArray<RelicData>("Data/Relics/relics_catalog"), d => d.id, "Relic");
+            IndexArray(_equipment, DataLoader.LoadArray<EquipmentData>("Data/Config/equipment_catalog"), d => d.id, "Equipment");
+            IndexArray(_stages, DataLoader.LoadArray<StageData>("Data/Stages/stages_chapter1"), d => d.id, "Stage");
 
             Validate();
             IsLoaded = true;
