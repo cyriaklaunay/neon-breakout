@@ -1,0 +1,17 @@
+{
+  "supports": [
+    {
+      "id": "support_001_salamandre",
+      "nameKey": "Salamandre",
+      "nature": "Fire",
+      "rarity": "SSR",
+      "maxLevel": 200,
+      "baseHP": 8000,
+      "baseATK": 1200,
+      "baseDEF": 600,
+      "baseVIT": 50,
+      "skillId": "skill_salamandre_fire",
+      "description": "Un dragon de feu ancien aux quatre pattes et deux ailes, invoqué pour calciner les ennemis."
+    }
+  ]
+}
