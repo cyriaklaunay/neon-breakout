@@ -7,6 +7,8 @@
         "MagicLegends.Economy",
         "MagicLegends.UI",
         "MagicLegends.Combat3D",
+        "MagicLegends.Campaign",
+        "MagicLegends.Game",
         "Unity.TextMeshPro",
         "Unity.RenderPipelines.Universal"
     ],

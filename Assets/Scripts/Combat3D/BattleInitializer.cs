@@ -12,11 +12,6 @@ namespace MagicLegends.Combat3D
     {
         [SerializeField] BattleFlowController flowController;
 
-        public event Action<BattleResult, BattleReport> OnBattleCompleted;
-
-        BattleConfig pendingConfig;
-        string pendingStageId;
-
         void OnEnable()
         {
             if (flowController != null)
@@ -29,10 +24,10 @@ namespace MagicLegends.Combat3D
                 flowController.OnBattleFinished -= HandleBattleFinished;
         }
 
-        public void Initialize(BattleConfig config, string stageId)
+        void Start()
         {
-            pendingConfig = config;
-            pendingStageId = stageId;
+            var config = BattleBridge.PendingConfig;
+            if (config == null) return;
 
             if (flowController != null)
                 flowController.StartBattle(config);
@@ -134,7 +129,7 @@ namespace MagicLegends.Combat3D
             var enemies = new List<BattleUnitSnapshot>();
             if (stage.enemyIds == null) return enemies;
 
-            var enemyTemplates = LoadEnemyCatalog();
+            var catalog = GameCatalog.Instance;
 
             for (int i = 0; i < stage.enemyIds.Length; i++)
             {
@@ -142,8 +137,8 @@ namespace MagicLegends.Combat3D
                 int level = (stage.enemyLevels != null && i < stage.enemyLevels.Length)
                     ? stage.enemyLevels[i] : 1;
 
-                EnemyData template;
-                if (!enemyTemplates.TryGetValue(enemyId, out template))
+                var template = catalog.GetEnemy(enemyId);
+                if (template == null)
                 {
                     Debug.LogWarning($"[BattleInitializer] Ennemi introuvable : {enemyId}");
                     continue;
@@ -183,7 +178,7 @@ namespace MagicLegends.Combat3D
 
         void HandleBattleFinished(BattleReport report)
         {
-            OnBattleCompleted?.Invoke(report.Result, report);
+            BattleBridge.OnBattleFinished?.Invoke(report.Result, report);
         }
 
         static SkillData MakeHeroSkill(HeroData hero, int skillIndex, SkillPhase phase)
@@ -249,18 +244,6 @@ namespace MagicLegends.Combat3D
 
             int idx = index < lines.Length ? index : index % lines.Length;
             return new BattleFormationSlot(lines[idx], positions[idx]);
-        }
-
-        static Dictionary<string, EnemyData> LoadEnemyCatalog()
-        {
-            var dict = new Dictionary<string, EnemyData>();
-            var enemies = DataLoader.LoadArray<EnemyData>("Data/Enemies/enemies_catalog");
-            foreach (var e in enemies)
-            {
-                if (!string.IsNullOrEmpty(e.id))
-                    dict[e.id] = e;
-            }
-            return dict;
         }
     }
 }

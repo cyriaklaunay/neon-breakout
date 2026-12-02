@@ -76,16 +76,14 @@ namespace MagicLegends.Campaign
             var enemies = new List<BattleUnitSnapshot>();
             if (stage.enemyIds == null) return enemies;
 
-            var enemyCatalog = LoadEnemyCatalog();
-
             for (int i = 0; i < stage.enemyIds.Length; i++)
             {
                 string enemyId = stage.enemyIds[i];
                 int level = (stage.enemyLevels != null && i < stage.enemyLevels.Length)
                     ? stage.enemyLevels[i] : 1;
 
-                EnemyData template;
-                if (!enemyCatalog.TryGetValue(enemyId, out template))
+                var template = _catalog.GetEnemy(enemyId);
+                if (template == null)
                 {
                     Debug.LogWarning($"[CampaignManager] Ennemi introuvable : {enemyId}");
                     continue;
@@ -188,20 +186,5 @@ namespace MagicLegends.Campaign
             };
         }
 
-        Dictionary<string, EnemyData> _enemyCatalogCache;
-
-        Dictionary<string, EnemyData> LoadEnemyCatalog()
-        {
-            if (_enemyCatalogCache != null) return _enemyCatalogCache;
-
-            _enemyCatalogCache = new Dictionary<string, EnemyData>();
-            var enemies = DataLoader.LoadArray<EnemyData>("Data/Enemies/enemies_catalog");
-            foreach (var e in enemies)
-            {
-                if (!string.IsNullOrEmpty(e.id))
-                    _enemyCatalogCache[e.id] = e;
-            }
-            return _enemyCatalogCache;
-        }
     }
 }

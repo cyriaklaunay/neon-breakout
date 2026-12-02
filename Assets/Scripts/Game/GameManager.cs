@@ -166,10 +166,15 @@ namespace MagicLegends
                 StageId = stageId,
                 Config = config
             };
+
+            BattleBridge.PendingConfig = config;
+            BattleBridge.PendingStageId = stageId;
+            BattleBridge.OnBattleFinished = HandleBattleFinished;
+
             SceneManager.LoadScene("BattleScene", LoadSceneMode.Additive);
         }
 
-        public void OnBattleFinished(BattleResult result, BattleReport report)
+        void HandleBattleFinished(BattleResult result, BattleReport report)
         {
             if (_activeBattle == null) return;
             _activeBattle.InProgress = false;
@@ -181,6 +186,12 @@ namespace MagicLegends
 
             _account?.SyncToSave();
             SaveManager.Instance.Save();
+            BattleBridge.Clear();
+        }
+
+        public void OnBattleFinished(BattleResult result, BattleReport report)
+        {
+            HandleBattleFinished(result, report);
         }
 
         public ActiveBattleState GetActiveBattleState() => _activeBattle;

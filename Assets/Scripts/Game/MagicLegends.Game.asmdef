@@ -4,7 +4,8 @@
     "references": [
         "MagicLegends.Core",
         "MagicLegends.Progression",
-        "MagicLegends.Economy"
+        "MagicLegends.Economy",
+        "MagicLegends.Campaign"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
