@@ -5,6 +5,7 @@
         "MagicLegends.Core",
         "MagicLegends.Progression",
         "MagicLegends.Economy",
+        "MagicLegends.Game",
         "MagicLegends.UI",
         "Unity.TextMeshPro"
     ],

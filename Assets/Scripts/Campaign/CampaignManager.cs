@@ -154,10 +154,10 @@ namespace MagicLegends.Campaign
             return _catalog.GetChapterStages(chapter);
         }
 
-        static FormationSlot AssignEnemySlot(int index, int total)
+        static BattleFormationSlot AssignEnemySlot(int index, int total)
         {
             if (total == 1)
-                return new FormationSlot(FormationLine.Front, LinePosition.Center);
+                return new BattleFormationSlot(FormationLine.Front, LinePosition.Center);
 
             FormationLine[] lines = { FormationLine.Front, FormationLine.Front, FormationLine.Mid,
                                       FormationLine.Mid, FormationLine.Back };
@@ -165,7 +165,7 @@ namespace MagicLegends.Campaign
                                          LinePosition.Left, LinePosition.Right };
 
             int idx = index < lines.Length ? index : index % lines.Length;
-            return new FormationSlot(lines[idx], positions[idx]);
+            return new BattleFormationSlot(lines[idx], positions[idx]);
         }
 
         static SkillData MakeEnemySkill(string skillId, SkillPhase phase, Nature nature)

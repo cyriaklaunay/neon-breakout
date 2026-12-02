@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using MagicLegends.Core.Data;
 using MagicLegends.UI.Components;
 
 namespace MagicLegends.UI.Screens
