@@ -4,7 +4,9 @@
     "references": [
         "MagicLegends.Core",
         "MagicLegends.Progression",
-        "MagicLegends.Economy"
+        "MagicLegends.Economy",
+        "MagicLegends.UI",
+        "Unity.TextMeshPro"
     ],
     "includePlatforms": [
         "Editor"
