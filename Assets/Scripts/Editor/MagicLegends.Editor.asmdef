@@ -1,0 +1,24 @@
+{
+    "name": "MagicLegends.Editor",
+    "rootNamespace": "MagicLegends.Editor",
+    "references": [
+        "MagicLegends.Core",
+        "MagicLegends.Progression",
+        "MagicLegends.Economy",
+        "MagicLegends.UI",
+        "MagicLegends.Combat3D",
+        "Unity.TextMeshPro",
+        "Unity.RenderPipelines.Universal"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
