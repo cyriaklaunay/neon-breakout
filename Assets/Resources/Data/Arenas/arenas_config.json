@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "arenaId": "arena_forest",
+      "prefabPath": "Prefabs/Arenas/Arena_Forest",
+      "ambientIntensity": 1.0,
+      "mainLightColorHex": "#FFF4D6",
+      "fogDensity": 0.01,
+      "stageMin": 1,
+      "stageMax": 5
+    },
+    {
+      "arenaId": "arena_cave",
+      "prefabPath": "Prefabs/Arenas/Arena_Cave",
+      "ambientIntensity": 0.4,
+      "mainLightColorHex": "#8899CC",
+      "fogDensity": 0.03,
+      "stageMin": 6,
+      "stageMax": 10
+    },
+    {
+      "arenaId": "arena_ruins",
+      "prefabPath": "Prefabs/Arenas/Arena_Ruins",
+      "ambientIntensity": 0.7,
+      "mainLightColorHex": "#C8C8D0",
+      "fogDensity": 0.015,
+      "stageMin": 11,
+      "stageMax": 15
+    },
+    {
+      "arenaId": "arena_boss_treant",
+      "prefabPath": "Prefabs/Arenas/Arena_Boss_Treant",
+      "ambientIntensity": 0.3,
+      "mainLightColorHex": "#9955CC",
+      "fogDensity": 0.05,
+      "stageMin": 16,
+      "stageMax": 20
+    }
+  ]
+}
