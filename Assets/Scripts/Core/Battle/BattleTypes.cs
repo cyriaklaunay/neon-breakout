@@ -1,39 +1,9 @@
 using System;
 using System.Collections.Generic;
+using MagicLegends.Core.Data;
 
 namespace MagicLegends.Core.Battle
 {
-    public enum HeroClass
-    {
-        Tank,
-        Support,
-        Mage,
-        Assassin,
-        Fighter
-    }
-
-    public enum Nature
-    {
-        Fire,
-        Water,
-        Wind,
-        Earth,
-        Light,
-        Dark
-    }
-
-    public enum Rarity
-    {
-        N,
-        UC,
-        R,
-        SR,
-        SSR,
-        SSRPlus,
-        UR,
-        LR
-    }
-
     public enum FormationLine
     {
         Front,
@@ -96,7 +66,7 @@ namespace MagicLegends.Core.Battle
     }
 
     [Serializable]
-    public struct StatBlock
+    public struct BattleStats
     {
         public long HP;
         public long ATK;
@@ -105,9 +75,9 @@ namespace MagicLegends.Core.Battle
         public long CritRate;   // basis points (0-10000 = 0%-100%)
         public long CritDmg;    // basis points (10000 = 100% = x2 damage)
 
-        public static StatBlock operator +(StatBlock a, StatBlock b)
+        public static BattleStats operator +(BattleStats a, BattleStats b)
         {
-            return new StatBlock
+            return new BattleStats
             {
                 HP = SafeMath.Add(a.HP, b.HP),
                 ATK = SafeMath.Add(a.ATK, b.ATK),
@@ -156,7 +126,7 @@ namespace MagicLegends.Core.Battle
         public HeroClass Class;
         public Nature Nature;
         public Rarity Rarity;
-        public StatBlock Stats;
+        public BattleStats Stats;
         public FormationSlot Slot;
         public TeamSide Side;
         public SkillData T1;

@@ -1,0 +1,16 @@
+{
+    "name": "MagicLegends.Progression",
+    "rootNamespace": "MagicLegends.Progression",
+    "references": [
+        "MagicLegends.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

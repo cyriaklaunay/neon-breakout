@@ -1,3 +1,5 @@
+using MagicLegends.Core.Data;
+
 namespace MagicLegends.Core.Battle
 {
     public static class DamageCalculator
