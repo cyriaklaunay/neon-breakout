@@ -29,12 +29,14 @@ namespace MagicLegends.Core.Data
         private Dictionary<string, RelicData> _relics = new Dictionary<string, RelicData>();
         private Dictionary<string, EquipmentData> _equipment = new Dictionary<string, EquipmentData>();
         private Dictionary<string, StageData> _stages = new Dictionary<string, StageData>();
+        private Dictionary<string, EnemyData> _enemies = new Dictionary<string, EnemyData>();
 
         public IReadOnlyDictionary<string, HeroData> Heroes => _heroes;
         public IReadOnlyDictionary<string, SupportData> Supports => _supports;
         public IReadOnlyDictionary<string, RelicData> Relics => _relics;
         public IReadOnlyDictionary<string, EquipmentData> Equipment => _equipment;
         public IReadOnlyDictionary<string, StageData> Stages => _stages;
+        public IReadOnlyDictionary<string, EnemyData> Enemies => _enemies;
 
         public bool IsLoaded { get; private set; }
 
@@ -45,18 +47,21 @@ namespace MagicLegends.Core.Data
             _relics.Clear();
             _equipment.Clear();
             _stages.Clear();
+            _enemies.Clear();
 
             IndexArray(_heroes, DataLoader.LoadArray<HeroData>("Data/Heroes/heroes_catalog"), d => d.id, "Hero");
             IndexArray(_supports, DataLoader.LoadArray<SupportData>("Data/Supports/supports_catalog"), d => d.id, "Support");
             IndexArray(_relics, DataLoader.LoadArray<RelicData>("Data/Relics/relics_catalog"), d => d.id, "Relic");
             IndexArray(_equipment, DataLoader.LoadArray<EquipmentData>("Data/Config/equipment_catalog"), d => d.id, "Equipment");
             IndexArray(_stages, DataLoader.LoadArray<StageData>("Data/Stages/stages_chapter1"), d => d.id, "Stage");
+            IndexArray(_enemies, DataLoader.LoadArray<EnemyData>("Data/Enemies/enemies_catalog"), d => d.id, "Enemy");
 
             Validate();
             IsLoaded = true;
 
             Debug.Log($"[GameCatalog] Loaded: {_heroes.Count} heroes, {_supports.Count} supports, " +
-                      $"{_relics.Count} relics, {_equipment.Count} equipment, {_stages.Count} stages");
+                      $"{_relics.Count} relics, {_equipment.Count} equipment, {_stages.Count} stages, " +
+                      $"{_enemies.Count} enemies");
         }
 
         private void IndexArray<T>(Dictionary<string, T> dict, T[] array,
@@ -98,8 +103,8 @@ namespace MagicLegends.Core.Data
                 {
                     foreach (var enemyId in stage.enemyIds)
                     {
-                        if (!string.IsNullOrEmpty(enemyId) && !_heroes.ContainsKey(enemyId))
-                            Debug.LogWarning($"[GameCatalog] Stage {stage.id}: enemy '{enemyId}' not in hero catalog");
+                        if (!string.IsNullOrEmpty(enemyId) && !_enemies.ContainsKey(enemyId))
+                            Debug.LogWarning($"[GameCatalog] Stage {stage.id}: enemy '{enemyId}' not in enemy catalog");
                     }
                 }
             }
@@ -126,6 +131,12 @@ namespace MagicLegends.Core.Data
         public EquipmentData GetEquipment(string id)
         {
             _equipment.TryGetValue(id, out var data);
+            return data;
+        }
+
+        public EnemyData GetEnemy(string id)
+        {
+            _enemies.TryGetValue(id, out var data);
             return data;
         }
 

@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using MagicLegends.Core.Data;
 
 namespace MagicLegends.UI.Components
 {
@@ -86,18 +87,4 @@ namespace MagicLegends.UI.Components
         }
     }
 
-    public struct HeroDisplayData
-    {
-        public string HeroId;
-        public string Name;
-        public int Level;
-        public int RarityIndex; // 0=N,1=UC,2=R,3=SR,4=SSR,5=SSR+,6=UR,7=LR
-        public int YellowStars;
-        public int RedStars;
-        public int AwakeningStars;
-        public bool Owned;
-        public Sprite Portrait;
-        public Sprite ClassIcon;
-        public Sprite NatureIcon;
-    }
 }

@@ -6,7 +6,6 @@ using MagicLegends.Core.Save;
 using MagicLegends.Core.Battle;
 using MagicLegends.Economy;
 using MagicLegends.Progression;
-using MagicLegends.UI.Components;
 
 namespace MagicLegends
 {
