@@ -1,0 +1,184 @@
+{
+  "items": [
+    {
+      "id": "equip_sword_iron",
+      "nameKey": "Épée de fer",
+      "slot": 0,
+      "rarity": 0,
+      "mainStat": "atk",
+      "mainValue": 30,
+      "maxLevel": 15
+    },
+    {
+      "id": "equip_sword_steel",
+      "nameKey": "Lame d'acier",
+      "slot": 0,
+      "rarity": 1,
+      "mainStat": "atk",
+      "mainValue": 55,
+      "maxLevel": 20
+    },
+    {
+      "id": "equip_sword_emerald",
+      "nameKey": "Épée émeraude",
+      "slot": 0,
+      "rarity": 2,
+      "mainStat": "atk",
+      "mainValue": 90,
+      "maxLevel": 30
+    },
+    {
+      "id": "equip_staff_oak",
+      "nameKey": "Bâton de chêne",
+      "slot": 0,
+      "rarity": 0,
+      "mainStat": "atk",
+      "mainValue": 25,
+      "maxLevel": 15
+    },
+    {
+      "id": "equip_armor_leather",
+      "nameKey": "Armure de cuir",
+      "slot": 1,
+      "rarity": 0,
+      "mainStat": "def",
+      "mainValue": 40,
+      "maxLevel": 15
+    },
+    {
+      "id": "equip_armor_chain",
+      "nameKey": "Cotte de mailles",
+      "slot": 1,
+      "rarity": 1,
+      "mainStat": "def",
+      "mainValue": 70,
+      "maxLevel": 20
+    },
+    {
+      "id": "equip_armor_plate",
+      "nameKey": "Armure de plates",
+      "slot": 1,
+      "rarity": 2,
+      "mainStat": "def",
+      "mainValue": 110,
+      "maxLevel": 30
+    },
+    {
+      "id": "equip_armor_mage_robe",
+      "nameKey": "Robe de mage",
+      "slot": 1,
+      "rarity": 1,
+      "mainStat": "hp",
+      "mainValue": 500,
+      "maxLevel": 20
+    },
+    {
+      "id": "equip_helm_iron",
+      "nameKey": "Casque de fer",
+      "slot": 2,
+      "rarity": 0,
+      "mainStat": "hp",
+      "mainValue": 300,
+      "maxLevel": 15
+    },
+    {
+      "id": "equip_helm_guardian",
+      "nameKey": "Heaume du gardien",
+      "slot": 2,
+      "rarity": 2,
+      "mainStat": "hp",
+      "mainValue": 800,
+      "maxLevel": 30
+    },
+    {
+      "id": "equip_helm_shadow",
+      "nameKey": "Capuche d'ombre",
+      "slot": 2,
+      "rarity": 1,
+      "mainStat": "vit",
+      "mainValue": 10,
+      "maxLevel": 20
+    },
+    {
+      "id": "equip_boots_leather",
+      "nameKey": "Bottes de cuir",
+      "slot": 3,
+      "rarity": 0,
+      "mainStat": "vit",
+      "mainValue": 5,
+      "maxLevel": 15
+    },
+    {
+      "id": "equip_boots_wind",
+      "nameKey": "Bottes du vent",
+      "slot": 3,
+      "rarity": 2,
+      "mainStat": "vit",
+      "mainValue": 15,
+      "maxLevel": 30
+    },
+    {
+      "id": "equip_boots_iron",
+      "nameKey": "Bottes ferrées",
+      "slot": 3,
+      "rarity": 1,
+      "mainStat": "def",
+      "mainValue": 35,
+      "maxLevel": 20
+    },
+    {
+      "id": "equip_ring_copper",
+      "nameKey": "Anneau de cuivre",
+      "slot": 4,
+      "rarity": 0,
+      "mainStat": "critRate",
+      "mainValue": 20,
+      "maxLevel": 15
+    },
+    {
+      "id": "equip_ring_ruby",
+      "nameKey": "Anneau rubis",
+      "slot": 4,
+      "rarity": 2,
+      "mainStat": "critRate",
+      "mainValue": 50,
+      "maxLevel": 30
+    },
+    {
+      "id": "equip_ring_sapphire",
+      "nameKey": "Anneau saphir",
+      "slot": 4,
+      "rarity": 1,
+      "mainStat": "critDmg",
+      "mainValue": 80,
+      "maxLevel": 20
+    },
+    {
+      "id": "equip_amulet_wooden",
+      "nameKey": "Amulette en bois",
+      "slot": 5,
+      "rarity": 0,
+      "mainStat": "hp",
+      "mainValue": 200,
+      "maxLevel": 15
+    },
+    {
+      "id": "equip_amulet_emerald",
+      "nameKey": "Amulette émeraude",
+      "slot": 5,
+      "rarity": 2,
+      "mainStat": "atk",
+      "mainValue": 75,
+      "maxLevel": 30
+    },
+    {
+      "id": "equip_amulet_silver",
+      "nameKey": "Amulette d'argent",
+      "slot": 5,
+      "rarity": 1,
+      "mainStat": "def",
+      "mainValue": 45,
+      "maxLevel": 20
+    }
+  ]
+}
